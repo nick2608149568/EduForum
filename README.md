@@ -3,8 +3,8 @@
 
 # 快速开始 
 ## 环境要求
-JDK 17+ /n
-Node.js 18+
-MySQL 8.0+
-Redis 7.0+
-Maven 3.9+
+JDK 17+  
+Node.js 18+  
+MySQL 8.0+  
+Redis 7.0+  
+Maven 3.9+  
