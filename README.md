@@ -3,7 +3,7 @@
 
 # 快速开始 
 ## 环境要求
-JDK 17+
+JDK 17+ /n
 Node.js 18+
 MySQL 8.0+
 Redis 7.0+
